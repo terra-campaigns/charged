@@ -33,8 +33,25 @@ Common folders:
 - Do not over-explain in published notes.
 - When uncertainty exists, mark it rather than invent continuity.
 - Skip a line between paragraphs, but not with bulleted lists.
-- For oldtech, facilities, and resurrected relics, follow Gene Wolfe's four-phase naming protocol (see Tier 2 rulings in `.agents/context/decisions.md`).
-- For narrative prose, adopt Gene Wolfe's cadence: the "anchor-and-veil" structure (concrete sensory anchors paired with cool philosophical detachment) and an 80/20 clarity-to-obscurity ratio.
+- For oldtech, facilities, and resurrected relics, follow Gene Wolfe's four-phase naming protocol (see `## Oldtech Naming Protocol` below).
+- For narrative prose, adopt Gene Wolfe's cadence (see `## Prose Cadence & Wolfean Register` below).
+
+### Oldtech Naming Protocol
+
+When proposing or creating names for oldtech artefacts, facilities, machines, and resurrected fauna, apply Gene Wolfe's four-phase protocol (reference: [`_gm-materials/digests/gene_wolfe_solar_cycle_analysis.md`](../_gm-materials/digests/gene_wolfe_solar_cycle_analysis.md#L59-L65)):
+
+1. *Functional & Physical Deconstruction*: Strip the technology down to its raw geometry, material behaviour, and secondary degraded utility.
+2. *Lexical Substitution / Pseudotranslation*: Never invent science-fiction techno-jargon. Substitute authentic archaic military, civic, heraldic, liturgical, or palaeontological terrestrial lexemes that describe the object's current social function, or use phonetically drifted historical surnames.
+3. *Sensory Estrangement (Ostranenie)*: Frame descriptions through raw sensory impressions and folklore utility, burying any engineering clue inside a casual parenthetical aside.
+4. *Delayed Taxonomic Traps*: When introducing an entity with a familiar historical label (e.g. *destrier*, *courier chough*), withhold its mechanical or anatomical divergence for subsequent encounters.
+
+### Prose Cadence & Wolfean Register
+
+In-setting campaign prose, session chronicles, and narrative descriptions should operationalise Gene Wolfe's cadence (reference: [`_gm-materials/digests/gene_wolfe_solar_cycle_analysis.md`](../_gm-materials/digests/gene_wolfe_solar_cycle_analysis.md#L24-L27)):
+
+- *Anchor-and-Veil Structure*: Pair hyper-specific, grounded sensory anchors (corrosion, fractured glass, soiled silk, river fog) with cool, aristocratic composure, technical parenthetical clues, and detached philosophical aphorisms rationalising questionable deeds.
+- *80/20 Clarity-to-Obscurity Ratio*: Maintain syntactic transparency and declarative economy across 80% of the sentence. Limit obscure or archaic terms to 20% (one or two precise nouns per sentence) to prevent purple parody.
+- *Clinical Detachment*: Treat grotesque body horror, executions, and strange technologies with surgical, professional nonchalance rather than melodramatic flourish.
 
 ## Aesthetics
 
@@ -58,7 +75,7 @@ Later-earth retro psychedelic science fantasy.
 ### Canon hierarchy
 
 - **Tier 1 canon** is the published campaign notes (listed in `.agents/context/tier1_sources.yml` and indexed in `.agents/context/catalog.json`). These notes are strong canon.
-- **Tier 2 canon** is Project Memory, visible conversation, confirmed GM rulings recorded in `.agents/context/decisions.md`, and archival session notes/prep in `_gm-materials/session-summaries/` and `_gm-materials/session-preps/`.
+- **Tier 2 canon** is Project Memory, visible conversation, confirmed GM rulings recorded in `_gm-materials/rulings/` (compiled into `_gm-materials/.cache/tier2.json`), and archival session notes/prep in `_gm-materials/session-summaries/` and `_gm-materials/session-preps/`.
 - **Tier 3 canon** is reference material (Pillar 3 commercial PDFs kept outside Git and Obsidian Sync) and structured digests in `_gm-materials/digests/` (indexed in `.agents/context/references.json`). It should be used as influence and possibility, not as automatic Charged canon.
 
 ### Context & Token Optimisation Policy
