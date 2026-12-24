@@ -30,3 +30,5 @@ __pycache__/
 _gm-materials/
 .agents/context/catalog.json
 .agents/context/rolling_glossary.md
+.agents/context/references.json
+_gm-materials/.cache/tier2.json
